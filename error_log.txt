@@ -1,0 +1,52 @@
+[2025-07-31 19:20:50] Error: Undefined array key "file" in C:\xampp\htdocs\myphp\error_handler.php on line 79
+URL: /myphp/register.php
+
+[2025-07-31 19:20:50] Error: Undefined array key "line" in C:\xampp\htdocs\myphp\error_handler.php on line 80
+URL: /myphp/register.php
+
+[2025-07-31 19:20:50] Custom Error: Registration successful in  on line 0
+URL: /myphp/register.php
+
+[2025-07-31 19:20:50] Error: Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\myphp\error_handler.php:221) in C:\xampp\htdocs\myphp\register.php on line 109
+URL: /myphp/register.php
+
+[2025-08-01 17:34:38] Custom Error: Registration failed: Email has pending payment
+Context: {"email":"rajeshpidathala19@gmail.com"}
+URL: /myphp/register.php
+--------------------------------------------------------------------------------
+
+[01-Aug-2025 17:36:19 Europe/Berlin] PHP Warning:  mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in C:\xampp\htdocs\myphp\send_email.php on line 34
+[2025-08-01 17:36:19] Custom Error: Failed to send registration email
+Context: {"email":"rajeshpidathala19@gmail.com","participant_id":24,"fullname":"rajesh"}
+URL: /myphp/register.php
+--------------------------------------------------------------------------------
+
+[2025-08-01 17:36:19] Custom Error: Registration successful
+Context: {"participant_id":24,"email":"rajeshpidathala19@gmail.com","fullname":"rajesh","email_sent":false}
+URL: /myphp/register.php
+--------------------------------------------------------------------------------
+
+[01-Aug-2025 17:57:06 Europe/Berlin] PHP Warning:  mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in C:\xampp\htdocs\myphp\update_test_payment.php on line 174
+[01-Aug-2025 17:59:07 Europe/Berlin] PHP Warning:  mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in C:\xampp\htdocs\myphp\send_email.php on line 34
+[2025-08-01 17:59:07] Custom Error: Failed to send registration email
+Context: {"email":"rajeshpidathala4@gmail.com","participant_id":25,"fullname":"rajesh"}
+URL: /myphp/register.php
+--------------------------------------------------------------------------------
+
+[2025-08-01 17:59:07] Custom Error: Registration successful
+Context: {"participant_id":25,"email":"rajeshpidathala4@gmail.com","fullname":"rajesh","email_sent":false}
+URL: /myphp/register.php
+--------------------------------------------------------------------------------
+
+[01-Aug-2025 18:26:46 Europe/Berlin] PHP Warning:  mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in C:\xampp\htdocs\myphp\send_email.php on line 34
+[2025-08-01 18:26:46] Custom Error: Failed to send registration email
+Context: {"email":"mamadhavlm662@gmail.com","participant_id":26,"fullname":"madhav"}
+URL: /myphp/register.php
+--------------------------------------------------------------------------------
+
+[2025-08-01 18:26:46] Custom Error: Registration successful
+Context: {"participant_id":26,"email":"mamadhavlm662@gmail.com","fullname":"madhav","email_sent":false}
+URL: /myphp/register.php
+--------------------------------------------------------------------------------
+
+[01-Aug-2025 18:31:26 Europe/Berlin] PHP Warning:  mail(): Failed to connect to mailserver at &quot;localhost&quot; port 25, verify your &quot;SMTP&quot; and &quot;smtp_port&quot; setting in php.ini or use ini_set() in C:\xampp\htdocs\myphp\update_test_payment.php on line 174
